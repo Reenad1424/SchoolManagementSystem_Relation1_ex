@@ -1,0 +1,11 @@
+package org.example.schoolmanagment_relationi_ex.Api;
+
+import lombok.AllArgsConstructor;
+import lombok.Data;
+
+@Data
+@AllArgsConstructor
+public class ApiResponse {
+
+    private String message;
+}
